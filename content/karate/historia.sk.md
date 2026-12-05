@@ -1,15 +1,16 @@
 ---
-title: "Karate – história"
+title: "História"
 description: "História karate: pôvod na Okinawe, vplyv čínskych bojových umení a najvýznamnejší majstri, ktorí formovali moderné karate."
 summary: ""
 date: 2007-03-04T00:00:00+01:00
 lastmod: 2026-09-19T00:00:00+02:00
 draft: false
 weight: 30
-toc: true
+toc: false
 params:
   seo:
-    title: ""
+    # Full title for the browser tab and search results, where the section heading above the page title is not seen
+    title: "Karate – história | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

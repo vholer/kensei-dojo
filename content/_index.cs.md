@@ -17,8 +17,8 @@ params:
     items:
       - name: "Kenjutsu"
         school: "Hyoho Niten Ichi-ryu"
-        portrait: { src: "images/founders/musashi.jpg", crop: "1088x1100 Top", name: "Miyamoto Musashi" }
-        text: "Umění japonského meče. Škola, kterou založil Miyamoto Musaši, se systémem kata s jedním i dvěma meči a s holí."
+        portrait: { src: "images/founders/musashi.jpg", crop: "1088x1100 Top", name: "Mijamoto Musaši" }
+        text: "Umění japonského meče. Škola, kterou založil Mijamoto Musaši, s technikami s jedním i dvěma meči a dalšími zbraněmi."
   seo:
     title: "Kensei Dojo Brno"
     description: ""

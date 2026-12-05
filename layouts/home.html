@@ -24,14 +24,26 @@
       <p class="branch-hero__first">{{ . | markdownify }}</p>
       {{- end }}
     </div>
-    {{- /* Historical prints of Musashi (data/musashi_prints.yaml), whole; CSS crops them to the intro.
-      The first is in src (no JavaScript); hero-art.js, right after the image, picks one of all at random. */}}
+    {{- /* Historical prints of Musashi and his own paintings (data/musashi_prints.yaml), whole unless the entry
+      crops them; CSS crops them to the intro. The first is in src (no JavaScript); hero-art.js, right after the
+      image, picks one of all at random. */}}
     {{- $prints := slice }}
     {{- range $p := site.Data.musashi_prints }}
-    {{- with resources.Get (printf "images/hero/%s" $p.file) }}
-    {{- $img := .Resize "960x webp q78" }}
+    {{- /* A plain file name is in images/hero/; a path with a folder (photos/…) is relative to images/ */}}
+    {{- with resources.Get (printf (cond (strings.Contains $p.file "/") "images/%s" "images/hero/%s") $p.file) }}
+    {{- $img := . }}
+    {{- range $p.crop }}{{ $img = $img.Crop . }}{{ end }}
+    {{- if gt $img.Width 960 }}{{ $img = $img.Resize "960x webp q78" }}{{ else }}{{ $img = $img.Process "webp q78" }}{{ end }}
     {{- $alt := printf (cond (eq site.Language.Lang "cs") "Miyamoto Musaši – dřevořez, %s" "Miyamoto Musaši – drevorez, %s") $p.artist }}
-    {{- $prints = $prints | append (slice (dict "src" $img.RelPermalink "alt" $alt "w" $img.Width "h" $img.Height)) }}
+    {{- with $p.title }}{{ with index . site.Language.Lang }}{{ $alt = printf "Miyamoto Musaši – %s" . }}{{ end }}{{ end }}
+    {{- $print := dict "src" $img.RelPermalink "alt" $alt "w" $img.Width "h" $img.Height }}
+    {{- /* focusX: which part of the width stays in view when the picture is cropped (default 50%, the middle) */}}
+    {{- with $p.focusX }}{{ $print = merge $print (dict "x" .) }}{{ end }}
+    {{- /* shiftY: moves the picture down inside its frame by this length (up when negative), on every screen size */}}
+    {{- with $p.shiftY }}{{ $print = merge $print (dict "dy" .) }}{{ end }}
+    {{- /* zoom: below 1 zooms out (wide screens), the frame narrowed from the side that fades into the text */}}
+    {{- with $p.zoom }}{{ $print = merge $print (dict "zoom" .) }}{{ end }}
+    {{- $prints = $prints | append (slice $print) }}
     {{- end }}
     {{- end }}
     {{- with index $prints 0 }}

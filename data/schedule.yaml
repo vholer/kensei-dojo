@@ -1,4 +1,5 @@
 # Weekly training schedule per language (= branch), for the list on the trainings page ({{< schedule >}}).
+# Session fields: time, what, and optional note (small text after the discipline, e.g. "každý druhý týden").
 sk:
   - day: "Pondelok"
   - day: "Utorok"
@@ -25,5 +26,7 @@ cs:
   - day: "Středa"
   - day: "Čtvrtek"
   - day: "Pátek"
+    sessions:
+      - { time: "19:00 – 21:00", what: "Kenjutsu", note: "každý druhý týden" }
   - day: "Sobota"
   - day: "Neděle"

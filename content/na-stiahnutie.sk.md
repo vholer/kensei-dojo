@@ -18,7 +18,7 @@ params:
 - [Stanovy klubu](/downloads/kensei/stanovy_senec.pdf)
 - [Prihláška](/downloads/kensei/prihlaska_senec.pdf)
 
-## Poukázanie 2 % z dane
+### Poukázanie 2 % z dane
 
 - [Vyhlásenie o poukázaní 2 % — fyzická osoba A](/downloads/kensei/DPFO-A_09.pdf)
 - [Vyhlásenie o poukázaní 2 % — fyzická osoba B](/downloads/kensei/DPFO-B_09.pdf)

@@ -1,5 +1,6 @@
 ---
-title: "Hyoho Niten Ichi-ryu – línia"
+title: "Línia"
+linkTitle: "Hyoho Niten Ichi-ryu – línia"
 description: "Línia predávania školy Hyoho Niten Ichi-ryu od zakladateľa Miyamota Musašiho až po súčasnosť."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
@@ -8,8 +9,10 @@ draft: false
 weight: 41
 toc: false
 params:
+  # Shown above the page title instead of the section title (layouts/single.html)
+  section_title: "Hyoho Niten Ichi-ryu"
   seo:
-    title: ""
+    title: "Hyoho Niten Ichi-ryu – línia | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

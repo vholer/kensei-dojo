@@ -1,15 +1,16 @@
 ---
-title: "Kenjutsu – história"
+title: "História"
 description: "História kenjutsu, umenia japonského meča, od obdobia Nara po tradičné šermiarske školy ryu a ich kata."
 summary: ""
 date: 2007-08-28T00:00:00+02:00
 lastmod: 2026-09-19T00:00:00+02:00
 draft: false
 weight: 40
-toc: true
+toc: false
 params:
   seo:
-    title: ""
+    # Full title for the browser tab and search results, where the section heading above the page title is not seen
+    title: "Kenjutsu – história | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

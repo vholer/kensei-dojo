@@ -1,5 +1,6 @@
 ---
-title: "Hyoho Niten Ichi-ryu – systém kata"
+title: "Systém kata"
+linkTitle: "Hyoho Niten Ichi-ryu – kata"
 description: "Prehľad systému kata školy Hyoho Niten Ichi-ryu – tachi seiho, kodachi seiho, nito seiho a ďalšie."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
@@ -8,8 +9,10 @@ draft: false
 weight: 42
 toc: false
 params:
+  # Shown above the page title instead of the section title (layouts/single.html)
+  section_title: "Hyoho Niten Ichi-ryu"
   seo:
-    title: ""
+    title: "Hyoho Niten Ichi-ryu – kata | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""
@@ -60,9 +63,6 @@ params:
 1. Haritsuke
 1. Nagashi uchi
 1. Aisen
-
-</div>
-<div>
 
 ### Nito seiho
 

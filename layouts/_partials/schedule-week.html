@@ -10,10 +10,13 @@
     <span class="branch-week__name">{{ $d.day }}</span>
     {{- range $d.sessions }}
     {{- $times := split (replace .time " " "") "–" }}
-    <span class="branch-week__what">{{ .what }}</span>
+    <span class="branch-week__what">{{ .what }}{{ with .note }} <span class="branch-week__note">({{ . }})</span>{{ end }}</span>
     <span class="branch-week__time" data-start="{{ index $times 0 }}" data-end="{{ index $times 1 }}">{{ .time }}</span>
     {{- end }}
   </li>
   {{- end }}
 </ol>
+{{- /* Brno (cs) has an every-other-week Friday training, which the script can't tell apart, so no nearest-training mark there */ -}}
+{{- if ne . "cs" }}
 {{- with resources.Get "js/next-training.js" }}{{ with . | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}"></script>{{ end }}{{ end }}
+{{- end }}

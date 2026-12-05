@@ -1,5 +1,6 @@
 ---
-title: "Goju ryu – systém kata"
+title: "Systém kata"
+linkTitle: "Goju ryu – systém kata"
 description: "Prehľad kata štýlu Goju ryu (Shodokan) – žiacke, dýchacie a majstrovské kata."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
@@ -8,8 +9,10 @@ draft: false
 weight: 32
 toc: false
 params:
+  # Shown above the page title instead of the section title (layouts/single.html)
+  section_title: "Goju ryu Shodokan"
   seo:
-    title: ""
+    title: "Goju ryu – systém kata | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

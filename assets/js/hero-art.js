@@ -7,4 +7,8 @@
   const pick = prints[Math.floor(Math.random() * prints.length)];
   img.src = pick.src;
   img.alt = pick.alt;
+  // A custom property, not an inline object-position: the CSS keeps its own vertical position per screen size
+  if (pick.x) img.style.setProperty('--kd-art-x', pick.x);
+  if (pick.dy) img.style.setProperty('--kd-art-dy', pick.dy);
+  if (pick.zoom) img.style.setProperty('--kd-art-zoom', pick.zoom);
 })();

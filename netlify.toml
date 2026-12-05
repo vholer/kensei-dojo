@@ -50,6 +50,38 @@
 	to = "/cs/kontakt/"
 	status = 301
 
+# Kenjutsu pages moved into /sk/kenjutsu/
+[[redirects]]
+	from = "/sk/kenjutsu-historie/"
+	to = "/sk/kenjutsu/historia/"
+	status = 301
+
+[[redirects]]
+	from = "/sk/hyoho-linia/"
+	to = "/sk/kenjutsu/hyoho-linia/"
+	status = 301
+
+[[redirects]]
+	from = "/sk/hyoho-kata/"
+	to = "/sk/kenjutsu/hyoho-kata/"
+	status = 301
+
+# Karate pages moved into /sk/karate/
+[[redirects]]
+	from = "/sk/karate-historia/"
+	to = "/sk/karate/historia/"
+	status = 301
+
+[[redirects]]
+	from = "/sk/goju-ryu-linia/"
+	to = "/sk/karate/goju-ryu-linia/"
+	status = 301
+
+[[redirects]]
+	from = "/sk/goju-ryu-kata/"
+	to = "/sk/karate/goju-ryu-kata/"
+	status = 301
+
 # Missing pages get the 404 page of their language (these rules only apply where no file exists)
 [[redirects]]
 	from = "/sk/*"

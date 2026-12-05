@@ -1,51 +1,51 @@
 [[main]]
   identifier = "karate"
   name = "Karate"
-  url = "/sk/karate-historia/"
+  url = "/sk/karate/historia/"
   weight = 10
 
 [[main]]
   identifier = "karate-historia"
   parent = "karate"
   name = "História"
-  url = "/sk/karate-historia/"
+  url = "/sk/karate/historia/"
   weight = 10
 
 [[main]]
   parent = "karate"
   name = "Goju ryu – línia"
-  url = "/sk/goju-ryu-linia/"
+  url = "/sk/karate/goju-ryu-linia/"
   weight = 20
 
 [[main]]
   parent = "karate"
   name = "Goju ryu – kata"
-  url = "/sk/goju-ryu-kata/"
+  url = "/sk/karate/goju-ryu-kata/"
   weight = 30
 
 [[main]]
   identifier = "kenjutsu"
   name = "Kenjutsu"
-  url = "/sk/kenjutsu-historie/"
+  url = "/sk/kenjutsu/historia/"
   weight = 20
 
 [[main]]
   identifier = "kenjutsu-historia"
   parent = "kenjutsu"
   name = "História"
-  url = "/sk/kenjutsu-historie/"
+  url = "/sk/kenjutsu/historia/"
   weight = 10
 
 [[main]]
   parent = "kenjutsu"
   name = "Hyoho Niten Ichi-ryu – línia"
-  url = "/sk/hyoho-linia/"
+  url = "/sk/kenjutsu/hyoho-linia/"
   weight = 20
 
 [[main]]
   parent = "kenjutsu"
   name = "Hyoho Niten Ichi-ryu – kata"
-  url = "/sk/hyoho-kata/"
+  url = "/sk/kenjutsu/hyoho-kata/"
   weight = 30
 
 [[main]]
@@ -62,8 +62,3 @@
   name = "Kontakt"
   url = "/sk/kontakt/"
   weight = 60
-
-[[footer]]
-  name = "Ochrana súkromia"
-  url = "/sk/privacy/"
-  weight = 10

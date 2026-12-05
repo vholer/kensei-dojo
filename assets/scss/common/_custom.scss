@@ -612,8 +612,6 @@ a.lang-switch__link--current {
 
     h2 {
         margin-top: 2.75rem;
-        padding-top: 1.5rem;
-        border-top: 1px solid rgba($kd-paper, 0.1);
         font-size: 1.5rem;
         font-weight: 600;
     }
@@ -647,6 +645,8 @@ a.lang-switch__link--current {
 }
 
 .page-header {
+    // A little more room between the top bar and the section line above the page title
+    margin-top: 3rem;
     margin-bottom: 2rem;
 
     h1 {
@@ -657,6 +657,16 @@ a.lang-switch__link--current {
     }
 }
 
+// Title of the page's section (e.g. Kenjutsu) above the page title
+.page-header__section {
+    margin-bottom: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba($kd-paper, 0.6);
+}
+
 // Inline images in page content. Classes, not style attributes: the site CSP blocks those.
 .page-figure {
     display: block;
@@ -664,7 +674,7 @@ a.lang-switch__link--current {
     height: auto;
     margin: 0 auto 1.5rem;
     border: 1px solid rgba($kd-paper, 0.14);
-    border-radius: 2px;
+    border-radius: 0.5rem;
 }
 
 .page-figure--small {
@@ -767,7 +777,7 @@ a.lang-switch__link--current {
     }
 }
 
-// The print (one of data/musashi_prints.yaml, picked at random): from lg the right half of the page (ending where
+// The print (one of data/musashi_prints.yaml, picked at random): from lg the right 60 % of the page (ending where
 // the content ends) at the full height of the intro, fading into the black towards the text. Not shown on narrower screens.
 .branch-hero__art {
     display: none;
@@ -778,7 +788,10 @@ a.lang-switch__link--current {
     width: 100%;
     height: 18rem;
     object-fit: cover;
-    object-position: 50% 25%;
+    // --kd-art-x: horizontal focus of some pictures, --kd-art-dy: how far some are moved down, or up when negative
+    // (focusX and shiftY in data/musashi_prints.yaml, set by hero-art.js); clamp() stops the move at the picture's
+    // edges (100 % puts its bottom edge at the bottom of the frame, 0 its top edge at the top)
+    object-position: var(--kd-art-x, 50%) #{"clamp(100%, 25% + var(--kd-art-dy, 0px), 0px)"};
     -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent);
     mask-image: linear-gradient(to bottom, #000 55%, transparent);
     // Opacity only (no filter), so the fade runs on the GPU without repaints; timed with the title entrance
@@ -793,12 +806,16 @@ a.lang-switch__link--current {
         display: block;
         right: 0;
         left: auto;
-        width: 50%;
-        max-width: 48rem;
+        // --kd-art-zoom (zoom in data/musashi_prints.yaml): below 1 a narrower frame, so a tall picture is cropped
+        // less at the top and bottom; it stays at the right edge, the fade on the left moves with it
+        width: calc(60% * var(--kd-art-zoom, 1));
+        max-width: calc(58rem * var(--kd-art-zoom, 1));
         height: 100%;
-        object-position: 50% 20%;
-        -webkit-mask-image: linear-gradient(to right, transparent, rgba(#000, 0.15) 10%, #000 35%);
-        mask-image: linear-gradient(to right, transparent, rgba(#000, 0.15) 10%, #000 35%);
+        object-position: var(--kd-art-x, 50%) #{"clamp(100%, 20% + var(--kd-art-dy, 0px), 0px)"};
+        // Smoothstep curve over the first 22 %: a fade without visible corners or a hard end
+        $kd-art-fade: linear-gradient(to right, rgba(#000, 0.000) 0%, rgba(#000, 0.043) 2.75%, rgba(#000, 0.156) 5.5%, rgba(#000, 0.316) 8.25%, rgba(#000, 0.500) 11%, rgba(#000, 0.684) 13.75%, rgba(#000, 0.844) 16.5%, rgba(#000, 0.957) 19.25%, rgba(#000, 1.000) 22%);
+        -webkit-mask-image: $kd-art-fade;
+        mask-image: $kd-art-fade;
     }
 }
 
@@ -975,14 +992,12 @@ a.lang-switch__link--current {
     display: flex;
     flex-direction: column;
     padding: 1.25rem 1.125rem 1.125rem;
-    border-radius: 0 3px 3px 0;
+    border-radius: 3px;
     background: rgba($kd-paper, 0.035);
-    box-shadow: inset 2px 0 0 $kd-vermilion;
-    transition: background-color 0.25s, box-shadow 0.25s;
+    transition: background-color 0.25s;
 
     &:hover {
         background: rgba($kd-paper, 0.06);
-        box-shadow: inset 4px 0 0 $kd-vermilion;
     }
 
     // Brno has a single discipline: keep the tile a readable width instead of the full row
@@ -1152,7 +1167,6 @@ a.lang-switch__link--current {
     align-items: baseline;
     padding: 0.625rem;
     background: rgba($kd-paper, 0.035);
-    box-shadow: inset 2px 0 0 $kd-vermilion;
 
     // Browsers without subgrid keep the fixed columns above
     @include media-breakpoint-down(sm) {
@@ -1181,6 +1195,14 @@ a.lang-switch__link--current {
     line-height: 1.3;
 }
 
+// Optional note after the discipline (data/schedule.yaml `note`), e.g. "každý druhý týden"
+.branch-week__note {
+    margin-left: 0.25rem;
+    color: rgba($kd-paper, 0.6);
+    font-size: 0.8125rem;
+    font-weight: 400;
+}
+
 .branch-week__time {
     grid-column: 2;
     color: rgba($kd-paper, 0.7);
@@ -1192,9 +1214,7 @@ a.lang-switch__link--current {
 .branch-week__day.is-next {
     grid-template-columns: 7rem 7.5rem auto 1fr;
     background: rgba($kd-vermilion, 0.14);
-    box-shadow:
-        inset 2px 0 0 $kd-vermilion,
-        inset 0 0 0 1px rgba($kd-vermilion, 0.55);
+    box-shadow: inset 0 0 0 1px rgba($kd-vermilion, 0.55);
 
     &::after {
         content: attr(data-next-label);
@@ -1223,22 +1243,17 @@ a.lang-switch__link--current {
     }
 }
 
-// Shared frame for contact tiles, person and address cards: no outline, a soft panel with a thin red line
-// along the left edge. On hover the panel lightens and the line thickens.
+// Shared frame for contact tiles, person and address cards: no outline, a soft panel that lightens on hover
 .contact-tile,
 .person-card,
 .address-card {
     position: relative;
-    border-radius: 0 3px 3px 0;
+    border-radius: 3px;
     background-color: rgba($kd-paper, 0.035);
-    box-shadow: inset 2px 0 0 $kd-vermilion;
-    transition:
-        background-color 0.2s ease,
-        box-shadow 0.2s ease;
+    transition: background-color 0.2s ease;
 
     &:hover {
         background-color: rgba($kd-paper, 0.06);
-        box-shadow: inset 4px 0 0 $kd-vermilion;
     }
 }
 
@@ -1459,80 +1474,61 @@ a.lang-switch__link--current {
     }
 }
 
-// Lineage ({{< lineage >}} shortcode): a timeline of generations. A numbered circle per master on a thin line,
-// the circles of the founder and of the present holder (last) in red.
+// Lineage ({{< lineage >}} shortcode): the generations as a quiet numbered list.
+// Small muted numbers, a thin neutral rule, then the names.
 .lineage ol {
-    position: relative;
     margin: 1.5rem 0 2rem;
     padding: 0;
     list-style: none;
     counter-reset: kd-generation;
-
-    // The connecting line, through the centres of the circles
-    &::before {
-        content: "";
-        position: absolute;
-        top: 1rem;
-        bottom: 1rem;
-        left: calc(1rem - 1px);
-        width: 2px;
-        background: linear-gradient(to bottom, $kd-vermilion, rgba($kd-paper, 0.15) 4rem);
-    }
 }
 
 .lineage li {
     position: relative;
-    min-height: 2rem;
-    margin: 0 0 0.375rem;
-    padding-block: 0.3rem;
-    padding-left: 3rem;
+    margin: 0;
+    padding: 0.35rem 0 0.35rem 3.25rem;
     color: $kd-paper;
-    font-size: 1.0625rem;
-    line-height: 1.3;
+    line-height: 1.4;
     counter-increment: kd-generation;
 
+    // The generation number, right-aligned so 9 and 10 line up
     &::before {
         content: counter(kd-generation);
         position: absolute;
-        top: 50%;
+        top: 0.35rem;
         left: 0;
-        display: grid;
-        place-items: center;
         width: 2rem;
-        height: 2rem;
-        border: 1px solid rgba($kd-paper, 0.3);
-        border-radius: 50%;
-        background: $kd-ink;
-        color: rgba($kd-paper, 0.8);
-        font-size: 0.8125rem;
-        font-weight: 500;
+        color: rgba($kd-paper, 0.45);
+        font-size: 0.875rem;
+        line-height: calc(1.0625rem * 1.4);
         font-variant-numeric: tabular-nums;
-        transform: translateY(-50%);
-        transition:
-            border-color 0.2s ease,
-            color 0.2s ease;
+        text-align: right;
     }
 
-    &:hover::before {
-        border-color: $kd-vermilion;
-        color: $kd-paper;
+    // The rule between the numbers and the names
+    &::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 2.625rem;
+        width: 1px;
+        background: rgba($kd-paper, 0.15);
     }
 
-    // The founder and the present holder of the lineage
+    // The founder and the present holder of the lineage: red number, bolder name
+    &:first-child,
+    &:last-child {
+        font-weight: 600;
+    }
+
     &:first-child::before,
     &:last-child::before {
-        border-color: $kd-vermilion;
-        background: $kd-vermilion;
-        color: #fff;
+        color: $kd-vermilion;
+        font-weight: 400;
     }
 }
 
 .docs-content .lineage li::marker {
     content: none;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .lineage li::before {
-        transition: none;
-    }
 }
