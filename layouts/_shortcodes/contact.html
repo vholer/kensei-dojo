@@ -1,18 +1,18 @@
-{{- /* One contact tile: {{< contact icon="mail|calendar-check|world|facebook|instagram" label="..." url="..." [text="..."] >}}
-     The whole tile is the link. Without text, the address is shown without "https://www." or a trailing slash.
+{{- /* One contact row: {{< contact icon="mail|calendar-check|world|facebook|instagram" label="..." url="..." [text="..."] >}}
+     Icon, small label, address and an arrow on one line between thin rules; the whole row is the link.
+     Without text, the address is shown without "https://www." or a trailing slash.
      mailto: addresses go through the theme's e-mail obfuscation, like ordinary Markdown e-mail links. */ -}}
 {{- $url := .Get "url" -}}
 {{- $text := .Get "text" | default (replaceRE `^https?://(www\.)?` "" $url | strings.TrimSuffix "/") -}}
-<div class="contact-tile">
-  <span class="contact-tile__icon">{{ partial "icon" (.Get "icon") }}</span>
-  <div class="contact-tile__body">
-    <span class="contact-tile__label">{{ .Get "label" }}</span>
-    <div class="contact-tile__value">
-      {{- if hasPrefix $url "mailto:" -}}
-        {{ partial "main/email" (dict "emailAddress" $url "emailTitle" (strings.TrimPrefix "mailto:" $url)) }}
-      {{- else -}}
-        <a href="{{ $url }}" rel="external">{{ $text }}</a>
-      {{- end -}}
-    </div>
-  </div>
-</div>
+<li class="contact-row">
+  <span class="contact-row__icon">{{ partial "icon" (.Get "icon") }}</span>
+  <span class="contact-row__label">{{ .Get "label" }}</span>
+  <span class="contact-row__value">
+    {{- if hasPrefix $url "mailto:" -}}
+      {{ partial "main/email" (dict "emailAddress" $url "emailTitle" (strings.TrimPrefix "mailto:" $url)) }}
+    {{- else -}}
+      <a href="{{ $url }}" rel="external">{{ $text }}</a>
+    {{- end -}}
+  </span>
+  <span class="contact-row__arrow" aria-hidden="true">→</span>
+</li>

@@ -15,11 +15,7 @@ params:
     robots: ""
 ---
 
-## Informácie
-
-{{< contacts >}}
-{{< contact icon="mail" label="E-mail" url="mailto:info.senec@kensei-dojo.com" >}}
-{{< /contacts >}}
+{{< contact-lead email="info.senec@kensei-dojo.com" >}}
 
 ## Kontaktné osoby
 

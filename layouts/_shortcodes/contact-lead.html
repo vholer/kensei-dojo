@@ -1,0 +1,8 @@
+{{- /* Opening of the contact page: "Napíšte nám", the club e-mail in large type and a short line, as plain text (no card).
+     {{< contact-lead email="..." >}}; the e-mail goes through the theme's obfuscation. */ -}}
+{{- $cs := eq .Page.Language.Lang "cs" -}}
+<div class="contact-lead">
+  <span class="contact-lead__label">{{ cond $cs "Napište nám" "Napíšte nám" }}</span>
+  <div class="contact-lead__mail">{{ partial "main/email" (dict "emailAddress" (printf "mailto:%s" (.Get "email")) "emailTitle" (.Get "email")) }}</div>
+  <p class="contact-lead__text">{{ cond $cs "Na otázky ke škole, tréninkům i první návštěvě rádi odpovíme." "Na otázky k tréningom, prvej návšteve aj členstvu radi odpovieme." }}</p>
+</div>

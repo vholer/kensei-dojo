@@ -1243,8 +1243,7 @@ a.lang-switch__link--current {
     }
 }
 
-// Shared frame for contact tiles, person and address cards: no outline, a soft panel that lightens on hover
-.contact-tile,
+// Shared frame for person and address cards: no outline, a soft panel that lightens on hover
 .person-card,
 .address-card {
     position: relative;
@@ -1257,26 +1256,7 @@ a.lang-switch__link--current {
     }
 }
 
-// Contact tiles ({{< contacts >}} / {{< contact >}} shortcodes): icon, small label, address; the whole tile is the link
-.contact-tiles {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 0.75rem;
-    margin-block: 1.5rem 2rem;
-
-    @include media-breakpoint-up(md) {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-}
-
-.contact-tile {
-    position: relative;
-    display: flex;
-    gap: 1rem;
-    align-items: center;
-    padding: 1rem 1.25rem;
-}
-
+// Round icon of the address card ({{< address >}})
 .contact-tile__icon {
     display: grid;
     flex-shrink: 0;
@@ -1294,17 +1274,58 @@ a.lang-switch__link--current {
     }
 }
 
-.contact-tile:hover .contact-tile__icon {
-    color: $kd-vermilion;
+// Contact rows ({{< contacts >}} / {{< contact >}} shortcodes): no cards, a list between thin rules.
+// Icon, label in a fixed column (so rows line up across sections), address, and a red arrow; the whole row is the link.
+.docs-content .contact-list {
+    margin-block: 1rem 2rem;
+    padding: 0;
+    list-style: none;
 }
 
-.contact-tile__body {
-    min-width: 0;
+.contact-row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.25rem 14rem minmax(0, 1fr) auto;
+    gap: 0 1rem;
+    align-items: center;
+    padding: 0.9rem 0.25rem;
+    border-top: 1px solid rgba($kd-paper, 0.1);
+
+    &:last-child {
+        border-bottom: 1px solid rgba($kd-paper, 0.1);
+    }
+
+    // Narrower screens: the label above the address, the icon and arrow beside both
+    @include media-breakpoint-down(md) {
+        grid-template-columns: 1.25rem minmax(0, 1fr) auto;
+        grid-template-areas:
+            "icon label arrow"
+            "icon value arrow";
+        row-gap: 0.15rem;
+
+        .contact-row__icon { grid-area: icon; }
+        .contact-row__label { grid-area: label; }
+        .contact-row__value { grid-area: value; }
+        .contact-row__arrow { grid-area: arrow; }
+    }
 }
 
-.contact-tile__label {
-    display: block;
-    margin-bottom: 0.15rem;
+.docs-content .contact-row::marker {
+    content: none;
+}
+
+.contact-row__icon {
+    display: flex;
+    color: rgba($kd-paper, 0.6);
+    transition: color 0.2s ease;
+
+    svg {
+        width: 1.25rem;
+        height: 1.25rem;
+    }
+}
+
+.contact-row__label {
     color: rgba($kd-paper, 0.6);
     font-size: 0.75rem;
     font-weight: 500;
@@ -1313,19 +1334,34 @@ a.lang-switch__link--current {
     text-transform: uppercase;
 }
 
-.contact-tile__value {
+.contact-row__value {
+    min-width: 0;
     color: $kd-paper;
     font-weight: 500;
     line-height: 1.4;
     overflow-wrap: anywhere;
 }
 
-// After the .docs-content link rules above, so the red underline does not apply inside tiles
-.docs-content .contact-tile a {
+.contact-row__arrow {
+    color: $kd-vermilion;
+    transition: transform 0.2s $kd-ease;
+}
+
+.contact-row:hover {
+    .contact-row__icon {
+        color: $kd-vermilion;
+    }
+
+    .contact-row__arrow {
+        transform: translateX(4px);
+    }
+}
+
+// After the .docs-content link rules above: no red underline in rows; the link is stretched over the row
+.docs-content .contact-row a {
     color: inherit;
     text-decoration: none;
 
-    // Stretched over the tile
     &::after {
         content: "";
         position: absolute;
@@ -1337,14 +1373,19 @@ a.lang-switch__link--current {
     }
 }
 
-.contact-tile:has(a:focus-visible) {
+.contact-row:hover .contact-row__value {
+    color: #fff;
+}
+
+.contact-row:has(a:focus-visible) {
     outline: 2px solid $kd-paper;
     outline-offset: 2px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .contact-tile,
     .contact-tile__icon,
+    .contact-row__icon,
+    .contact-row__arrow,
     .person-card,
     .address-card {
         transition: none;
@@ -1474,6 +1515,62 @@ a.lang-switch__link--current {
     }
 }
 
+// Opening of the contact page ({{< contact-lead >}}): plain text, no card. A small label, the club e-mail in large type
+// (red underline on hover, like the other links) and a short line.
+.contact-lead {
+    // The bottom margin is larger than the next heading's top margin (2.75rem), since the two collapse
+    margin-block: 1.5rem 3.5rem;
+}
+
+.contact-lead__label {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: rgba($kd-paper, 0.6);
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.contact-lead__mail {
+    color: #fff;
+    font-size: #{"clamp(1.375rem, 3.2vw, 1.875rem)"};
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+// The link is written by the theme's e-mail script, without a class
+.docs-content .contact-lead__mail a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.2em;
+    transition: text-decoration-color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+        color: #fff;
+        text-decoration-color: $kd-vermilion;
+    }
+}
+
+.contact-lead__text {
+    margin: 0.6rem 0 0;
+    color: rgba($kd-paper, 0.7);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .docs-content .contact-lead__mail a {
+        transition: none;
+    }
+}
+
 // Lineage ({{< lineage >}} shortcode): the generations as a quiet numbered list.
 // Small muted numbers, a thin neutral rule, then the names.
 .lineage ol {
@@ -1493,7 +1590,7 @@ a.lang-switch__link--current {
 
     // The generation number, right-aligned so 9 and 10 line up
     &::before {
-        content: counter(kd-generation);
+        content: counter(kd-generation) ".";
         position: absolute;
         top: 0.35rem;
         left: 0;

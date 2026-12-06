@@ -16,11 +16,7 @@ params:
 ---
 
 
-## Informace
-
-{{< contacts >}}
-{{< contact icon="mail" label="E-mail" url="mailto:info.brno@kensei-dojo.com" >}}
-{{< /contacts >}}
+{{< contact-lead email="info.brno@kensei-dojo.com" >}}
 
 ## Tréninky
 
