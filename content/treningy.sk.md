@@ -23,4 +23,4 @@ params:
 
 Bratislavská 10/57, 900 82 Blatné
 
-<a href="https://mapy.com/s/pujasekure"><img src="/images/maps/mapa.sk.png" width="400" height="466"/></a>
+<a href="https://mapy.com/s/pujasekure"><img src="/images/maps/mapa.sk.png" width="500" height="466"/></a>

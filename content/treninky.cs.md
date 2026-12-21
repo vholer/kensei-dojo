@@ -27,4 +27,4 @@ Před prvním tréninkem nám napište na [info.brno@kensei-dojo.com](mailto:inf
 
 Tělocvična ZŠ, Cacovická 1228/4, 602 00 Brno
 
-<a href="https://mapy.com/s/lokodacabu"><img src="/images/maps/mapa.cs.png" width="400" height="466"/></a>
+<a href="https://mapy.com/s/lokodacabu"><img src="/images/maps/mapa.cs.png" width="500" height="466"/></a>
