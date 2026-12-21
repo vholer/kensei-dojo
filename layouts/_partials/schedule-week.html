@@ -5,7 +5,7 @@
   (dict "now" "Právě teď" "today" "Dnes" "tomorrow" "Zítra" "next" "Nejbližší")
   (dict "now" "Práve teraz" "today" "Dnes" "tomorrow" "Zajtra" "next" "Najbližší") }}
 <ol class="branch-week" data-labels="{{ jsonify $labels }}">
-  {{- range $i, $d := index site.Data.schedule . }}
+  {{- range $i, $d := index hugo.Data.schedule . }}
   <li class="branch-week__day{{ if not $d.sessions }} branch-week__day--rest{{ end }}" data-weekday="{{ $i }}">
     <span class="branch-week__name">{{ $d.day }}</span>
     {{- range $d.sessions }}

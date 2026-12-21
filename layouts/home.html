@@ -28,7 +28,7 @@
       crops them; CSS crops them to the intro. The first is in src (no JavaScript); hero-art.js, right after the
       image, picks one of all at random. */}}
     {{- $prints := slice }}
-    {{- range $p := site.Data.musashi_prints }}
+    {{- range $p := hugo.Data.musashi_prints }}
     {{- /* A plain file name is in images/hero/; a path with a folder (photos/…) is relative to images/ */}}
     {{- with resources.Get (printf (cond (strings.Contains $p.file "/") "images/%s" "images/hero/%s") $p.file) }}
     {{- $img := . }}
