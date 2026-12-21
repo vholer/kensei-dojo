@@ -8,16 +8,14 @@ sk:
   - day: "Streda"
   - day: "Štvrtok"
     sessions:
-      - { time: "19:00 – 21:00", what: "Kobudo" }
+      - { time: "19:00 – 21:00", what: "Kenjutsu" }
   - day: "Piatok"
     sessions:
-      - { time: "19:00 – 21:30", what: "Karate" }
+      - { time: "19:00 – 21:30", what: "Karate / Kobudo" }
   - day: "Sobota"
-    sessions:
-      - { time: "9:00 – 11:00", what: "Kenjutsu" }
   - day: "Nedeľa"
     sessions:
-      - { time: "9:00 – 11:00", what: "Karate" }
+      - { time: "9:00 – 11:00", what: "Karate / Kobudo" }
 cs:
   - day: "Pondělí"
     sessions:

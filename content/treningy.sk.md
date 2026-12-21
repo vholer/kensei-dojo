@@ -21,6 +21,6 @@ params:
 
 ## Miesto
 
-Obecný klub Blatné, Šarfická 300/37, 900 82 Blatné
+Bratislavská 10/57, 900 82 Blatné
 
-<iframe style="border:none" src="https://mapy.com/s/fekocujopo" width="700" height="466" frameborder="0"></iframe>
+<a href="https://mapy.com/s/pujasekure"><img src="/images/maps/mapa.sk.png" width="400" height="466"/></a>
