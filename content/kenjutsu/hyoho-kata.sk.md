@@ -20,16 +20,17 @@ params:
 
 <img src="/images/kensei/hyohokata.jpg" alt="Kata Hyoho Niten Ichi-ryu" class="page-figure page-figure--right">
 
-## Systém
+## Osnova
 
-- [Tachi seiho](#tachi-seiho)
-- [Kodachi seiho](#kodachi-seiho)
-- [Nito seiho](#nito-seiho)
-- Okugi tachi seiho
-- Aikuchi
-- [Bo ai bo seiho](#bo-ai-bo-seiho)
-- [Tachi ai bo seiho](#tachi-ai-bo-seiho)
-- Jutte jutsu
+- Kenjutsu:
+  - [Tachi seiho](#tachi-seiho)
+  - [Kodachi seiho](#kodachi-seiho)
+  - [Nito seiho](#nito-seiho)
+- Bōjutsu:
+  - [Tachi ai bo seiho](#tachi-ai-bo-seiho)
+  - [Bo ai bo seiho](#bo-ai-bo-seiho)
+- Jitte to jutsu
+- Aikuchi roppo
 
 ## Kenjutsu
 
@@ -75,7 +76,7 @@ params:
 </div>
 </div>
 
-## Bojutsu
+## Bōjutsu
 
 <div class="kata-columns">
 <div>
