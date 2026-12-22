@@ -1,6 +1,6 @@
 ---
 title: "Na stiahnutie"
-description: "Dokumenty na stiahnutie – stanovy klubu, prihláška a tlačivá k poukázaniu 2 % z dane pre Kensei Dojo Senec."
+description: "Dokumenty na stiahnutie - stanovy klubu, prihláška a tlačivá k poukázaniu 2 % z dane pre Kensei Dojo Senec."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2026-09-19T00:00:00+02:00

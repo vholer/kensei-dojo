@@ -2,7 +2,7 @@
   identifier = "karate"
   name = "Karate"
   url = "/sk/karate/historia/"
-  weight = 10
+  weight = 20
 
 [[main]]
   identifier = "karate-historia"
@@ -13,13 +13,13 @@
 
 [[main]]
   parent = "karate"
-  name = "Goju ryu – línia"
+  name = "Goju ryu - línia"
   url = "/sk/karate/goju-ryu-linia/"
   weight = 20
 
 [[main]]
   parent = "karate"
-  name = "Goju ryu – kata"
+  name = "Goju ryu - kata"
   url = "/sk/karate/goju-ryu-kata/"
   weight = 30
 
@@ -27,7 +27,7 @@
   identifier = "kenjutsu"
   name = "Kenjutsu"
   url = "/sk/kenjutsu/historia/"
-  weight = 20
+  weight = 10
 
 [[main]]
   identifier = "kenjutsu-historia"
@@ -38,15 +38,27 @@
 
 [[main]]
   parent = "kenjutsu"
-  name = "Hyoho Niten Ichi-ryu – línia"
+  name = "Hyoho Niten Ichi-ryu - línia"
   url = "/sk/kenjutsu/hyoho-linia/"
   weight = 20
 
 [[main]]
   parent = "kenjutsu"
-  name = "Hyoho Niten Ichi-ryu – kata"
+  name = "Hyoho Niten Ichi-ryu - kata"
   url = "/sk/kenjutsu/hyoho-kata/"
   weight = 30
+
+[[main]]
+  identifier = "kobudo"
+  name = "Kobudo"
+  url = "/sk/kobudo/ryuei-kata/"
+  weight = 25
+
+[[main]]
+  parent = "kobudo"
+  name = "Ryuei-ryu Kobudo - kata"
+  url = "/sk/kobudo/ryuei-kata/"
+  weight = 10
 
 [[main]]
   name = "Tréningy"

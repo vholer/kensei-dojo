@@ -1,6 +1,6 @@
 ---
 title: "Línia"
-linkTitle: "Goju ryu – línia (Shodokan)"
+linkTitle: "Goju ryu - línia (Shodokan)"
 description: "Línia predávania štýlu Goju ryu Shodokan od Kanrya Higaonnu až po súčasnosť."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
@@ -12,7 +12,7 @@ params:
   # Shown above the page title instead of the section title (layouts/single.html)
   section_title: "Goju ryu Shodokan"
   seo:
-    title: "Goju ryu – línia (Shodokan) | Kensei Dojo"
+    title: "Goju ryu - línia (Shodokan) | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

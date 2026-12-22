@@ -4,27 +4,27 @@ sk:
   - day: "Pondelok"
   - day: "Utorok"
     sessions:
-      - { time: "19:00 – 21:00", what: "Kenjutsu" }
+      - { time: "19:00 - 21:00", what: "Kenjutsu" }
   - day: "Streda"
   - day: "Štvrtok"
     sessions:
-      - { time: "19:00 – 21:00", what: "Kenjutsu" }
+      - { time: "19:00 - 21:00", what: "Kenjutsu" }
   - day: "Piatok"
     sessions:
-      - { time: "19:00 – 21:30", what: "Karate / Kobudo" }
+      - { time: "19:00 - 21:30", what: "Karate / Kobudo" }
   - day: "Sobota"
   - day: "Nedeľa"
     sessions:
-      - { time: "9:00 – 11:00", what: "Karate / Kobudo" }
+      - { time: "9:00 - 11:00", what: "Karate / Kobudo" }
 cs:
   - day: "Pondělí"
     sessions:
-      - { time: "19:00 – 21:00", what: "Kenjutsu" }
+      - { time: "19:00 - 21:00", what: "Kenjutsu" }
   - day: "Úterý"
   - day: "Středa"
   - day: "Čtvrtek"
   - day: "Pátek"
     sessions:
-      - { time: "19:00 – 21:00", what: "Kenjutsu", note: "každý druhý týden" }
+      - { time: "19:00 - 21:00", what: "Kenjutsu", note: "každý druhý týden" }
   - day: "Sobota"
   - day: "Neděle"

@@ -10,7 +10,7 @@ toc: false
 params:
   seo:
     # Full title for the browser tab and search results, where the section heading above the page title is not seen
-    title: "Kenjutsu – história | Kensei Dojo"
+    title: "Kenjutsu - história | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""
@@ -18,7 +18,7 @@ params:
 
 <img src="/images/kensei/two_samurais.jpg" alt="Dvaja samuraji" class="page-figure page-figure--right">
 
-Kenjutsu — umenie meča, je japonské bojové umenie, ktorého počiatky sú spojené so vznikom tradičného japonského meča a siahajú až do obdobia Nara (710–794). Japonský meč — symbol, ktorý je odpradávna úzko spätý s históriou japonského národa, kultúry a ľudu — bol chodom historických udalostí postupne zdokonalený na jedinečnú a dokonalú vojnovú zbraň a zároveň bol vysoko cenený aj ako jedinečné umelecké dielo. V období Heian (794–1185) sa stáva výsadou japonských bojovníkov (samurajov), a tak umenie boja s mečom prežíva svoje zdokonalenie až do majstrovskej podoby. Vzniklo veľké množstvo tradičných šermiarskych škôl — ryu (hlavne od obdobia Muromachi 1392–1573), ktorých spôsob boja sa odovzdávaním z generácie na generáciu zachoval až dodnes.
+Kenjutsu — umenie meča, je japonské bojové umenie, ktorého počiatky sú spojené so vznikom tradičného japonského meča a siahajú až do obdobia Nara (710-794). Japonský meč — symbol, ktorý je odpradávna úzko spätý s históriou japonského národa, kultúry a ľudu — bol chodom historických udalostí postupne zdokonalený na jedinečnú a dokonalú vojnovú zbraň a zároveň bol vysoko cenený aj ako jedinečné umelecké dielo. V období Heian (794-1185) sa stáva výsadou japonských bojovníkov (samurajov), a tak umenie boja s mečom prežíva svoje zdokonalenie až do majstrovskej podoby. Vzniklo veľké množstvo tradičných šermiarskych škôl — ryu (hlavne od obdobia Muromachi 1392-1573), ktorých spôsob boja sa odovzdávaním z generácie na generáciu zachoval až dodnes.
 
 <img src="/images/kensei/hakudo.jpg" alt="Hakudo" class="page-figure page-figure--left">
 

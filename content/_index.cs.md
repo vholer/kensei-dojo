@@ -1,6 +1,6 @@
 ---
 title: "Kensei Dojo Brno"
-description: "Kensei Dojo Brno – česká pobočka klubu tradičního japonského šermu (kenjutsu), škola Hyoho Niten Ichi-ryu."
+description: "Kensei Dojo Brno - česká pobočka klubu tradičního japonského šermu (kenjutsu), škola Hyoho Niten Ichi-ryu."
 summary: ""
 date: 2023-09-07T16:33:54+02:00
 lastmod: 2026-11-14T00:00:00+01:00

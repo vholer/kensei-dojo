@@ -1,7 +1,7 @@
 ---
 title: "Systém kata"
-linkTitle: "Hyoho Niten Ichi-ryu – kata"
-description: "Prehľad systému kata školy Hyoho Niten Ichi-ryu – tachi seiho, kodachi seiho, nito seiho a ďalšie."
+linkTitle: "Hyoho Niten Ichi-ryu - kata"
+description: "Prehľad systému kata školy Hyoho Niten Ichi-ryu - tachi seiho, kodachi seiho, nito seiho a ďalšie."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2026-09-19T00:00:00+02:00
@@ -12,7 +12,7 @@ params:
   # Shown above the page title instead of the section title (layouts/single.html)
   section_title: "Hyoho Niten Ichi-ryu"
   seo:
-    title: "Hyoho Niten Ichi-ryu – kata | Kensei Dojo"
+    title: "Hyoho Niten Ichi-ryu - kata | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""

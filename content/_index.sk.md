@@ -1,6 +1,6 @@
 ---
 title: "Kensei Dojo Senec"
-description: "Kensei Dojo Senec – klub okinawského karate Goju ryu, kobuda a tradičného japonského šermu (kenjutsu) v Senci."
+description: "Kensei Dojo Senec - klub okinawského karate Goju ryu, kobuda a tradičného japonského šermu (kenjutsu) v Senci."
 summary: ""
 date: 2023-09-07T16:33:54+02:00
 lastmod: 2026-11-14T00:00:00+01:00
@@ -32,8 +32,10 @@ params:
           - { label: "Línia", url: "/sk/karate/goju-ryu-linia/" }
           - { label: "Kata", url: "/sk/karate/goju-ryu-kata/" }
       - name: "Kobudo"
-        school: "Okinawské zbrane"
+        school: "Ryuei-ryu Kobudo"
         text: "Tradičné okinawské zbrane, ktoré dopĺňajú tréning karate."
+        links:
+          - { label: "Kata", url: "/sk/kobudo/ryuei-kata/" }
   seo:
     title: "Kensei Dojo Senec"
     description: ""

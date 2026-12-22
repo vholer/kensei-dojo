@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-description: "Kontaktní údaje na Kensei Dojo Brno – e-mail, přihlášení na trénink, sociální sítě."
+description: "Kontaktní údaje na Kensei Dojo Brno - e-mail, přihlášení na trénink, sociální sítě."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2026-09-19T00:00:00+02:00

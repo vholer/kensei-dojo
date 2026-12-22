@@ -10,7 +10,7 @@ toc: false
 params:
   seo:
     # Full title for the browser tab and search results, where the section heading above the page title is not seen
-    title: "Karate – história | Kensei Dojo"
+    title: "Karate - história | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""
@@ -28,16 +28,16 @@ Samotné Tode nemalo jednotné techniky. Tieto sa líšili podľa toho, z ktorej
 
 Postupom času si ľudia zvykli na názvy **Tomari Te**, **Shuri Te** a **Naha Te**. Najvýznamnejšími majstrami okinawského Te boli:
 
-- Sokon Matsumura (1828–1898, Shuri Te)
-- Kosaku Matsumora (1829–1898, Tomari Te)
-- Kanryo Higaonna (1853–1916, Naha Te)
-- Anko Itosu (1830/31/32?–1916, Shuri Te)
+- Sokon Matsumura (1828-1898, Shuri Te)
+- Kosaku Matsumora (1829-1898, Tomari Te)
+- Kanryo Higaonna (1853-1916, Naha Te)
+- Anko Itosu (1830/31/32?-1916, Shuri Te)
 
 Títo majstri mali mnoho žiakov, avšak do dejín sa najviac zapísali traja z nich:
 
-- Gichin Funakoshi (1868–1957, zakladateľ Shotokan ryu)
-- Kenwa Mabuni (1889–1952, zakladateľ Shito ryu)
-- Chojun Miyagi (1888–1953, zakladateľ Goju ryu)
+- Gichin Funakoshi (1868-1957, zakladateľ Shotokan ryu)
+- Kenwa Mabuni (1889-1952, zakladateľ Shito ryu)
+- Chojun Miyagi (1888-1953, zakladateľ Goju ryu)
 
 ---
 

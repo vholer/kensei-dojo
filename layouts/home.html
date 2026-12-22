@@ -34,8 +34,8 @@
     {{- $img := . }}
     {{- range $p.crop }}{{ $img = $img.Crop . }}{{ end }}
     {{- if gt $img.Width 960 }}{{ $img = $img.Resize "960x webp q78" }}{{ else }}{{ $img = $img.Process "webp q78" }}{{ end }}
-    {{- $alt := printf (cond (eq site.Language.Lang "cs") "Miyamoto Musaši – dřevořez, %s" "Miyamoto Musaši – drevorez, %s") $p.artist }}
-    {{- with $p.title }}{{ with index . site.Language.Lang }}{{ $alt = printf "Miyamoto Musaši – %s" . }}{{ end }}{{ end }}
+    {{- $alt := printf (cond (eq site.Language.Lang "cs") "Miyamoto Musaši - dřevořez, %s" "Miyamoto Musaši - drevorez, %s") $p.artist }}
+    {{- with $p.title }}{{ with index . site.Language.Lang }}{{ $alt = printf "Miyamoto Musaši - %s" . }}{{ end }}{{ end }}
     {{- $print := dict "src" $img.RelPermalink "alt" $alt "w" $img.Width "h" $img.Height }}
     {{- /* focusX: which part of the width stays in view when the picture is cropped (default 50%, the middle) */}}
     {{- with $p.focusX }}{{ $print = merge $print (dict "x" .) }}{{ end }}

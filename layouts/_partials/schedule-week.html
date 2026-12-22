@@ -9,7 +9,7 @@
   <li class="branch-week__day{{ if not $d.sessions }} branch-week__day--rest{{ end }}" data-weekday="{{ $i }}">
     <span class="branch-week__name">{{ $d.day }}</span>
     {{- range $d.sessions }}
-    {{- $times := split (replace .time " " "") "–" }}
+    {{- $times := split (replace .time " " "") "-" }}
     <span class="branch-week__what">{{ .what }}{{ with .note }} <span class="branch-week__note">({{ . }})</span>{{ end }}</span>
     <span class="branch-week__time" data-start="{{ index $times 0 }}" data-end="{{ index $times 1 }}">{{ .time }}</span>
     {{- end }}

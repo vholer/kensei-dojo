@@ -1,6 +1,6 @@
 ---
 title: "Kontakt"
-description: "Kontaktné údaje klubu Kensei Dojo Senec – sídlo, prezident, generálny sekretár, webmaster a informácie."
+description: "Kontaktné údaje klubu Kensei Dojo Senec - sídlo, prezident, generálny sekretár, webmaster a informácie."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2026-09-19T00:00:00+02:00
@@ -15,14 +15,13 @@ params:
     robots: ""
 ---
 
-{{< contact-lead email="info.senec@kensei-dojo.com" >}}
+{{< contact-lead email="razga@hotmail.com" >}}
 
 ## Kontaktné osoby
 
 {{< persons >}}
-{{< person role="Prezident" name="Filip Rázga" phone="+421 903 031 518" email="president@kensei-dojo.com" >}}
-{{< person role="Generálny sekretár" name="Jana Minaroviech" phone="+421 915 879 550" email="secretary.senec@kensei-dojo.com" >}}
-{{< person role="Webmaster" name="Ondřej Martinák" phone="+420 724 511 940" email="webmaster@kensei-dojo.com" >}}
+{{< person role="Prezident" name="Filip Rázga">}}
+{{< person role="Generálny sekretár" name="Jana Minaroviech">}}
 {{< /persons >}}
 
 ## Sídlo klubu

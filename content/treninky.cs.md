@@ -1,6 +1,6 @@
 ---
 title: "Tréninky"
-description: "Rozvrh tréninků Kensei Dojo Brno – čas, místo konání a přihlašování."
+description: "Rozvrh tréninků Kensei Dojo Brno - čas, místo konání a přihlašování."
 summary: ""
 date: 2023-09-07T16:12:03+02:00
 lastmod: 2026-09-19T00:00:00+02:00
