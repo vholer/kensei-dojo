@@ -12,7 +12,7 @@ params:
   # Shown above the page title instead of the section title (layouts/single.html)
   section_title: "Ryuei-ryu Kobudo"
   seo:
-    title: "Kobudo - kata | Kensei Dojo"
+    title: "Ryuei-ryu Kobudo - kata | Kensei Dojo"
     description: ""
     canonical: ""
     robots: ""
