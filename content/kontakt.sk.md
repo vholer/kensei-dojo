@@ -15,7 +15,7 @@ params:
     robots: ""
 ---
 
-{{< contact-lead email="razga@hotmail.com" >}}
+{{< contact-lead email="info.senec@kensei-dojo.com" >}}
 
 ## Kontaktné osoby
 
