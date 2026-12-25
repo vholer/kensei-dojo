@@ -1,14 +1,27 @@
 [[main]]
   identifier = "kenjutsu"
   name = "Kenjutsu"
-  url = "/cs/kenjutsu/hyoho-kata/"
+  url = "/cs/kenjutsu/historie/"
   weight = 5
+
+[[main]]
+  identifier = "kenjutsu-historie"
+  parent = "kenjutsu"
+  name = "Historie"
+  url = "/cs/kenjutsu/historie/"
+  weight = 10
+
+[[main]]
+  parent = "kenjutsu"
+  name = "Hyoho Niten Ichi-ryu - linie"
+  url = "/cs/kenjutsu/hyoho-linie/"
+  weight = 20
 
 [[main]]
   parent = "kenjutsu"
   name = "Hyoho Niten Ichi-ryu - kata"
   url = "/cs/kenjutsu/hyoho-kata/"
-  weight = 10
+  weight = 30
 
 [[main]]
   name = "Tréninky"
