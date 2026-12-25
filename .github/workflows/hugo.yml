@@ -31,7 +31,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HUGO_VERSION: 0.172.3
-      # Keep in step with netlify.toml; newer Dart Sass breaks Bootstrap 5's SCSS
       DART_SASS_VERSION: 1.97.3
     steps:
       - name: Install Hugo CLI
