@@ -1,4 +1,16 @@
 [[main]]
+  identifier = "kenjutsu"
+  name = "Kenjutsu"
+  url = "/cs/kenjutsu/hyoho-kata/"
+  weight = 5
+
+[[main]]
+  parent = "kenjutsu"
+  name = "Hyoho Niten Ichi-ryu - kata"
+  url = "/cs/kenjutsu/hyoho-kata/"
+  weight = 10
+
+[[main]]
   name = "Tréninky"
   url = "/cs/treninky/"
   weight = 10
